@@ -1,37 +1,52 @@
 {
-  "generated_at": "2026-12-01T08:26:41.708142Z",
-  "prediction_date": "2026-11-30",
+  "generated_at": "2026-12-01T23:23:24.881957Z",
+  "prediction_date": "2026-12-01",
   "ml": {
     "py_day_quality": 1,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 38,
-    "py_confidence": 52,
+    "py_bias_strength": 40,
+    "py_confidence": 57,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 69.27,
-      "bear_prob": 30.73,
+      "bull_prob": 70.05,
+      "bear_prob": 29.95,
       "bias_label": "BULLISH",
-      "type_proba_max": 66.27
+      "type_proba_max": 75.23
     }
   },
   "prices": {
-    "nas100": 27081.0,
-    "qqq": 657.969970703125,
-    "vix": 21.93000030517578,
-    "ratio": 41.15841331035289
+    "nas100": 27472.25,
+    "qqq": 670.0050048828125,
+    "vix": 19.25,
+    "ratio": 41.003051917209255
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 2,
+    "list": [
+      {
+        "title": "ISM Manufacturing PMI",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
+      },
+      {
+        "title": "JOLTS Job Openings",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
+      }
+    ]
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 316.0
+    "diff": 371.5
   },
   "cot": {
     "ok": false,
@@ -44,18 +59,18 @@
     "ok": true,
     "expiration": "2026-12-04",
     "qqq_strikes": {
-      "cw1": 665.0,
-      "cw2": 670.0,
+      "cw1": 670.0,
+      "cw2": 665.0,
       "pw1": 635.0,
-      "pw2": 590.0,
-      "max_pain": 645.0
+      "pw2": 555.0,
+      "max_pain": 650.0
     },
     "nas100_strikes": {
-      "cw1": 27370,
-      "cw2": 27576,
-      "pw1": 26136,
-      "pw2": 24283,
-      "max_pain": 26547
+      "cw1": 27472,
+      "cw2": 27267,
+      "pw1": 26037,
+      "pw2": 22757,
+      "max_pain": 26652
     },
     "needs_manual_override": false
   },
