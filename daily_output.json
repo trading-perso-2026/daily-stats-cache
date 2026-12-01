@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:37:53.560698Z",
+  "generated_at": "2026-12-01T04:30:44.789411Z",
   "prediction_date": "2026-11-30",
   "ml": {
     "py_day_quality": 1,
@@ -60,27 +60,9 @@
     "needs_manual_override": false
   },
   "judas": {
-    "generated_at": "2026-11-27T22:50:07.505766Z",
-    "ok": true,
-    "prix_open_ny": 26580.0,
-    "prix_extreme": 26226.0,
-    "prix_actuel": 26793.0,
-    "mouvement_initial": -354.0,
-    "amplitude": 354.0,
-    "direction": -1,
-    "recuperation": 567.0,
-    "recuperation_pct": 160.2,
-    "judas_confirme": true,
-    "biais_ml_predit": 1,
-    "atr_daily": 1087.7,
-    "seuil_invalidation": 543.8,
-    "mouvement_total": 213.0,
-    "scenario_holds": true,
-    "tv_update1_active": true,
-    "tv_update1_judas_confirmed": true,
-    "tv_update1_judas_dir": -1,
-    "tv_update1_judas_amp": 354,
-    "tv_update1_scenario_holds": true
+    "generated_at": "2026-12-01T04:30:43.878275Z",
+    "ok": false,
+    "error": "Session NY pas encore ouverte ou pas assez de données"
   },
   "postlunch": {
     "generated_at": "2026-11-28T01:16:29.803136Z",
