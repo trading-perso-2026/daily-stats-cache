@@ -1,52 +1,37 @@
 {
-  "generated_at": "2026-12-01T23:23:24.881957Z",
+  "generated_at": "2026-12-02T04:07:16.549553Z",
   "prediction_date": "2026-12-01",
   "ml": {
     "py_day_quality": 1,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 40,
-    "py_confidence": 57,
+    "py_bias_strength": 49,
+    "py_confidence": 60,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 70.05,
-      "bear_prob": 29.95,
+      "bull_prob": 74.63,
+      "bear_prob": 25.37,
       "bias_label": "BULLISH",
-      "type_proba_max": 75.23
+      "type_proba_max": 72.51
     }
   },
   "prices": {
-    "nas100": 27472.25,
+    "nas100": 27353.75,
     "qqq": 670.0050048828125,
     "vix": 19.25,
-    "ratio": 41.003051917209255
+    "ratio": 40.82618756673962
   },
   "news": {
     "ok": true,
-    "count": 2,
-    "list": [
-      {
-        "title": "ISM Manufacturing PMI",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
-      },
-      {
-        "title": "JOLTS Job Openings",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
-      }
-    ]
+    "count": 0,
+    "list": []
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 371.5
+    "diff": 253.5
   },
   "cot": {
     "ok": false,
@@ -66,11 +51,11 @@
       "max_pain": 650.0
     },
     "nas100_strikes": {
-      "cw1": 27472,
-      "cw2": 27267,
-      "pw1": 26037,
-      "pw2": 22757,
-      "max_pain": 26652
+      "cw1": 27354,
+      "cw2": 27149,
+      "pw1": 25925,
+      "pw2": 22659,
+      "max_pain": 26537
     },
     "needs_manual_override": false
   },
