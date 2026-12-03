@@ -1,37 +1,45 @@
 {
-  "generated_at": "2026-12-02T14:59:36.543436Z",
+  "generated_at": "2026-12-03T04:30:59.483411Z",
   "prediction_date": "2026-12-02",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 0,
-    "py_bias_strength": 0,
-    "py_confidence": 34,
+    "py_bias_strength": 9,
+    "py_confidence": 43,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 50.49,
-      "bear_prob": 49.51,
+      "bull_prob": 54.52,
+      "bear_prob": 45.48,
       "bias_label": "NEUTRAL",
-      "type_proba_max": 68.25
+      "type_proba_max": 77.84
     }
   },
   "prices": {
-    "nas100": 27293.25,
-    "qqq": 670.0050048828125,
-    "vix": 19.25,
-    "ratio": 40.73588973379943
+    "nas100": 27546.0,
+    "qqq": 666.22998046875,
+    "vix": 18.389999389648438,
+    "ratio": 41.346082895607644
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 1,
+    "list": [
+      {
+        "title": "ISM Services PMI",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
+      }
+    ]
   },
   "overnight": {
     "ok": true,
-    "bias": "Down",
-    "diff": -266.5
+    "bias": "Flat",
+    "diff": -18.25
   },
   "cot": {
     "ok": false,
@@ -44,18 +52,18 @@
     "ok": true,
     "expiration": "2026-12-04",
     "qqq_strikes": {
-      "cw1": 400.0,
-      "cw2": 410.0,
-      "pw1": 400.0,
-      "pw2": 410.0,
-      "max_pain": 400.0
+      "cw1": 670.0,
+      "cw2": 700.0,
+      "pw1": 555.0,
+      "pw2": 590.0,
+      "max_pain": 655.0
     },
     "nas100_strikes": {
-      "cw1": 16294,
-      "cw2": 16702,
-      "pw1": 16294,
-      "pw2": 16702,
-      "max_pain": 16294
+      "cw1": 27702,
+      "cw2": 28942,
+      "pw1": 22947,
+      "pw2": 24394,
+      "max_pain": 27082
     },
     "needs_manual_override": false
   },
