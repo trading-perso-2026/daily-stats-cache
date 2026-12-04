@@ -1,34 +1,62 @@
 {
-  "generated_at": "2026-12-03T19:25:20.370008Z",
-  "prediction_date": "2026-12-03",
+  "generated_at": "2026-12-04T05:41:34.500041Z",
+  "prediction_date": "2026-12-04",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": 0,
-    "py_bias_strength": 5,
-    "py_confidence": 34,
+    "py_bias": 1,
+    "py_bias_strength": 30,
+    "py_confidence": 39,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 47.22,
-      "bear_prob": 52.78,
-      "bias_label": "NEUTRAL",
-      "type_proba_max": 63.58
+      "bull_prob": 65.48,
+      "bear_prob": 34.52,
+      "bias_label": "BULLISH",
+      "type_proba_max": 48.62
     }
   },
   "prices": {
-    "nas100": 27309.25,
-    "qqq": 666.239990234375,
-    "vix": 20.049999237060547,
-    "ratio": 40.99010927037409
+    "nas100": 27042.5,
+    "qqq": 672.1099853515625,
+    "vix": 18.450000762939453,
+    "ratio": 40.235230229253034
   },
   "news": {
     "ok": true,
-    "count": 1,
+    "count": 5,
     "list": [
       {
-        "title": "ISM Services PMI",
+        "title": "Average Hourly Earnings m/m",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "impact": 3,
+        "flag": "🔥",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      },
+      {
+        "title": "Unemployment Rate",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      },
+      {
+        "title": "Prelim UoM Consumer Sentiment",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
+      },
+      {
+        "title": "Prelim UoM Inflation Expectations",
         "impact": 1,
         "flag": "🟠",
         "time_utc_str": "10:00",
@@ -39,7 +67,7 @@
   "overnight": {
     "ok": true,
     "bias": "Down",
-    "diff": -107.75
+    "diff": -614.0
   },
   "cot": {
     "ok": false,
@@ -59,11 +87,11 @@
       "max_pain": 400.0
     },
     "nas100_strikes": {
-      "cw1": 16396,
-      "cw2": 16806,
-      "pw1": 16396,
-      "pw2": 16806,
-      "max_pain": 16396
+      "cw1": 16094,
+      "cw2": 16496,
+      "pw1": 16094,
+      "pw2": 16496,
+      "max_pain": 16094
     },
     "needs_manual_override": false
   },
