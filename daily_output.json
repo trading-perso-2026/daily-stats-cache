@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:10:35.982853Z",
+  "generated_at": "2026-12-05T00:46:49.950715Z",
   "prediction_date": "2026-12-04",
   "ml": {
     "py_day_quality": 0,
@@ -119,7 +119,7 @@
     "tv_update1_scenario_holds": true
   },
   "postlunch": {
-    "generated_at": "2026-12-05T00:10:35.068137Z",
+    "generated_at": "2026-12-05T00:46:48.950275Z",
     "ok": false,
     "error": "Pas de données après NY open"
   }
