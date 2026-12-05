@@ -1,73 +1,37 @@
 {
-  "generated_at": "2026-12-05T00:46:49.950715Z",
+  "generated_at": "2026-12-05T13:57:58.613409Z",
   "prediction_date": "2026-12-04",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 21,
+    "py_bias_strength": 27,
     "py_confidence": 32,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 60.99,
-      "bear_prob": 39.01,
+      "bull_prob": 63.59,
+      "bear_prob": 36.41,
       "bias_label": "BULLISH",
-      "type_proba_max": 43.16
+      "type_proba_max": 37.61
     }
   },
   "prices": {
-    "nas100": 27074.5,
-    "qqq": 657.5599975585938,
-    "vix": 19.959999084472656,
-    "ratio": 41.17418958045338
+    "nas100": 26937.75,
+    "qqq": 654.5499877929688,
+    "vix": 21.649999618530273,
+    "ratio": 41.154610804943275
   },
   "news": {
     "ok": true,
-    "count": 5,
-    "list": [
-      {
-        "title": "Average Hourly Earnings m/m",
-        "impact": 2,
-        "flag": "🔴",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "Non-Farm Employment Change",
-        "impact": 3,
-        "flag": "🔥",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "Unemployment Rate",
-        "impact": 2,
-        "flag": "🔴",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "Prelim UoM Consumer Sentiment",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
-      },
-      {
-        "title": "Prelim UoM Inflation Expectations",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
-      }
-    ]
+    "count": 0,
+    "list": []
   },
   "overnight": {
     "ok": true,
     "bias": "Down",
-    "diff": -580.5
+    "diff": -718.75
   },
   "cot": {
     "ok": false,
@@ -78,20 +42,20 @@
   },
   "options": {
     "ok": true,
-    "expiration": "2026-12-11",
+    "expiration": "2026-12-18",
     "qqq_strikes": {
-      "cw1": 705.0,
-      "cw2": 680.0,
-      "pw1": 620.0,
-      "pw2": 650.0,
-      "max_pain": 666.0
+      "cw1": 700.0,
+      "cw2": 720.0,
+      "pw1": 580.0,
+      "pw2": 590.0,
+      "max_pain": 674.0
     },
     "nas100_strikes": {
-      "cw1": 29028,
-      "cw2": 27998,
-      "pw1": 25528,
-      "pw2": 26763,
-      "max_pain": 27422
+      "cw1": 28808,
+      "cw2": 29631,
+      "pw1": 23870,
+      "pw2": 24281,
+      "max_pain": 27738
     },
     "needs_manual_override": false
   },
