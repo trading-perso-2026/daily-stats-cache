@@ -1,37 +1,45 @@
 {
-  "generated_at": "2026-12-08T06:01:53.084887Z",
-  "prediction_date": "2026-12-07",
+  "generated_at": "2026-12-08T16:09:36.933046Z",
+  "prediction_date": "2026-12-08",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": -1,
-    "py_bias_strength": 18,
+    "py_bias": 1,
+    "py_bias_strength": 16,
     "py_confidence": 28,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 40.62,
-      "bear_prob": 59.38,
-      "bias_label": "BEARISH",
-      "type_proba_max": 39.86
+      "bull_prob": 58.32,
+      "bear_prob": 41.68,
+      "bias_label": "BULLISH",
+      "type_proba_max": 40.99
     }
   },
   "prices": {
-    "nas100": 26486.75,
-    "qqq": 644.0800170898438,
-    "vix": 23.260000228881836,
-    "ratio": 41.12338420259562
+    "nas100": 26529.75,
+    "qqq": 645.3099975585938,
+    "vix": 23.06999969482422,
+    "ratio": 41.11163642337823
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 1,
+    "list": [
+      {
+        "title": "Treasury Sec Bessent Speaks",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "09:30",
+        "hhmm_utc": 930
+      }
+    ]
   },
   "overnight": {
     "ok": true,
-    "bias": "Down",
-    "diff": -451.0
+    "bias": "Up",
+    "diff": 39.0
   },
   "cot": {
     "ok": false,
@@ -44,18 +52,18 @@
     "ok": true,
     "expiration": "2026-12-11",
     "qqq_strikes": {
-      "cw1": 680.0,
-      "cw2": 670.0,
+      "cw1": 670.0,
+      "cw2": 680.0,
       "pw1": 620.0,
-      "pw2": 650.0,
-      "max_pain": 663.0
+      "pw2": 555.0,
+      "max_pain": 657.0
     },
     "nas100_strikes": {
-      "cw1": 27964,
-      "cw2": 27553,
-      "pw1": 25496,
-      "pw2": 26730,
-      "max_pain": 27265
+      "cw1": 27545,
+      "cw2": 27956,
+      "pw1": 25489,
+      "pw2": 22817,
+      "max_pain": 27010
     },
     "needs_manual_override": false
   },
