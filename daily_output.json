@@ -1,45 +1,66 @@
 {
-  "generated_at": "2026-12-09T03:31:26.509862Z",
-  "prediction_date": "2026-12-08",
+  "generated_at": "2026-12-09T18:38:22.223193Z",
+  "prediction_date": "2026-12-09",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": 1,
-    "py_bias_strength": 15,
-    "py_confidence": 31,
+    "py_bias": 0,
+    "py_bias_strength": 4,
+    "py_confidence": 25,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 57.51,
-      "bear_prob": 42.49,
-      "bias_label": "BULLISH",
-      "type_proba_max": 47.07
+      "bull_prob": 47.89,
+      "bear_prob": 52.11,
+      "bias_label": "NEUTRAL",
+      "type_proba_max": 47.31
     }
   },
   "prices": {
-    "nas100": 26732.0,
-    "qqq": 649.7999877929688,
-    "vix": 21.6200008392334,
-    "ratio": 41.13881271496272
+    "nas100": 26772.5,
+    "qqq": 652.0200805664062,
+    "vix": 21.59000015258789,
+    "ratio": 41.06085195526935
   },
   "news": {
     "ok": true,
-    "count": 1,
+    "count": 4,
     "list": [
       {
-        "title": "Treasury Sec Bessent Speaks",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "09:30",
-        "hhmm_utc": 930
+        "title": "Federal Funds Rate",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "14:00",
+        "hhmm_utc": 1400
+      },
+      {
+        "title": "FOMC Economic Projections",
+        "impact": 3,
+        "flag": "🔥",
+        "time_utc_str": "14:00",
+        "hhmm_utc": 1400
+      },
+      {
+        "title": "FOMC Statement",
+        "impact": 3,
+        "flag": "🔥",
+        "time_utc_str": "14:00",
+        "hhmm_utc": 1400
+      },
+      {
+        "title": "FOMC Press Conference",
+        "impact": 3,
+        "flag": "🔥",
+        "time_utc_str": "14:30",
+        "hhmm_utc": 1430
       }
     ]
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 241.25
+    "diff": 59.5
   },
   "cot": {
     "ok": false,
@@ -54,16 +75,16 @@
     "qqq_strikes": {
       "cw1": 670.0,
       "cw2": 680.0,
-      "pw1": 620.0,
-      "pw2": 555.0,
-      "max_pain": 657.0
+      "pw1": 555.0,
+      "pw2": 620.0,
+      "max_pain": 656.0
     },
     "nas100_strikes": {
-      "cw1": 27563,
-      "cw2": 27974,
-      "pw1": 25506,
-      "pw2": 22832,
-      "max_pain": 27028
+      "cw1": 27511,
+      "cw2": 27921,
+      "pw1": 22789,
+      "pw2": 25458,
+      "max_pain": 26936
     },
     "needs_manual_override": false
   },
