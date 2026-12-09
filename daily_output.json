@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:53:01.599848Z",
+  "generated_at": "2026-12-09T02:49:51.011695Z",
   "prediction_date": "2026-12-08",
   "ml": {
     "py_day_quality": 0,
@@ -73,7 +73,7 @@
     "error": "Session NY pas encore ouverte ou pas assez de données"
   },
   "postlunch": {
-    "generated_at": "2026-12-08T06:01:52.366303Z",
+    "generated_at": "2026-12-09T02:49:50.505258Z",
     "ok": false,
     "error": "Pas de données après NY open"
   }
