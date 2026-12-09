@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:34:07.183560Z",
+  "generated_at": "2026-12-09T00:43:22.937886Z",
   "prediction_date": "2026-12-08",
   "ml": {
     "py_day_quality": 0,
@@ -68,7 +68,7 @@
     "needs_manual_override": false
   },
   "judas": {
-    "generated_at": "2026-12-09T00:34:06.704423Z",
+    "generated_at": "2026-12-09T00:43:22.547789Z",
     "ok": false,
     "error": "Session NY pas encore ouverte ou pas assez de données"
   },
