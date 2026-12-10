@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T20:30:22.072007Z",
+  "generated_at": "2026-12-10T23:49:51.252979Z",
   "prediction_date": "2026-12-10",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": 0,
-    "py_bias_strength": 6,
-    "py_confidence": 19,
+    "py_bias": -1,
+    "py_bias_strength": 16,
+    "py_confidence": 26,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 53.12,
-      "bear_prob": 46.88,
-      "bias_label": "NEUTRAL",
-      "type_proba_max": 33.11
+      "bull_prob": 41.73,
+      "bear_prob": 58.27,
+      "bias_label": "BEARISH",
+      "type_proba_max": 36.24
     }
   },
   "prices": {
-    "nas100": 26079.0,
-    "qqq": 635.3099975585938,
-    "vix": 25.8799991607666,
-    "ratio": 41.04925170423557
+    "nas100": 25914.75,
+    "qqq": 632.4199829101562,
+    "vix": 26.25,
+    "ratio": 40.97712074300716
   },
   "news": {
     "ok": true,
@@ -60,7 +60,7 @@
   "overnight": {
     "ok": true,
     "bias": "Down",
-    "diff": -805.25
+    "diff": -968.25
   },
   "cot": {
     "ok": false,
@@ -80,11 +80,11 @@
       "max_pain": 655.0
     },
     "nas100_strikes": {
-      "cw1": 27093,
-      "cw2": 27503,
-      "pw1": 26272,
-      "pw2": 25451,
-      "max_pain": 26887
+      "cw1": 27045,
+      "cw2": 27455,
+      "pw1": 26225,
+      "pw2": 25406,
+      "max_pain": 26840
     },
     "needs_manual_override": false
   },
