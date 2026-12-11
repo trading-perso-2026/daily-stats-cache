@@ -1,66 +1,45 @@
 {
-  "generated_at": "2026-12-10T23:49:51.252979Z",
+  "generated_at": "2026-12-11T01:53:34.120063Z",
   "prediction_date": "2026-12-10",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": -1,
-    "py_bias_strength": 16,
-    "py_confidence": 26,
+    "py_bias_strength": 19,
+    "py_confidence": 27,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 41.73,
-      "bear_prob": 58.27,
+      "bull_prob": 40.13,
+      "bear_prob": 59.87,
       "bias_label": "BEARISH",
-      "type_proba_max": 36.24
+      "type_proba_max": 35.97
     }
   },
   "prices": {
-    "nas100": 25914.75,
+    "nas100": 25775.5,
     "qqq": 632.4199829101562,
     "vix": 26.25,
-    "ratio": 40.97712074300716
+    "ratio": 40.75693478468367
   },
   "news": {
     "ok": true,
-    "count": 4,
+    "count": 1,
     "list": [
       {
-        "title": "Core CPI m/m",
+        "title": "FOMC Member Waller Speaks",
         "impact": 3,
         "flag": "🔥",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "Core CPI y/y",
-        "impact": 3,
-        "flag": "🔥",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "CPI m/m",
-        "impact": 3,
-        "flag": "🔥",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "CPI y/y",
-        "impact": 3,
-        "flag": "🔥",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
+        "time_utc_str": "14:00",
+        "hhmm_utc": 1400
       }
     ]
   },
   "overnight": {
     "ok": true,
     "bias": "Down",
-    "diff": -968.25
+    "diff": -1107.25
   },
   "cot": {
     "ok": false,
@@ -80,11 +59,11 @@
       "max_pain": 655.0
     },
     "nas100_strikes": {
-      "cw1": 27045,
-      "cw2": 27455,
-      "pw1": 26225,
-      "pw2": 25406,
-      "max_pain": 26840
+      "cw1": 26900,
+      "cw2": 27307,
+      "pw1": 26084,
+      "pw2": 25269,
+      "max_pain": 26696
     },
     "needs_manual_override": false
   },
