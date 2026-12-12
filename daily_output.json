@@ -1,45 +1,37 @@
 {
-  "generated_at": "2026-12-11T21:38:31.963998Z",
+  "generated_at": "2026-12-12T00:16:33.591416Z",
   "prediction_date": "2026-12-11",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 28,
-    "py_confidence": 37,
+    "py_bias_strength": 27,
+    "py_confidence": 36,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 64.03,
-      "bear_prob": 35.97,
+      "bull_prob": 63.69,
+      "bear_prob": 36.31,
       "bias_label": "BULLISH",
-      "type_proba_max": 46.12
+      "type_proba_max": 46.04
     }
   },
   "prices": {
-    "nas100": 26353.0,
+    "nas100": 26348.5,
     "qqq": 640.4099731445312,
     "vix": 23.25,
-    "ratio": 41.15020237833259
+    "ratio": 41.14317562954867
   },
   "news": {
     "ok": true,
-    "count": 1,
-    "list": [
-      {
-        "title": "FOMC Member Waller Speaks",
-        "impact": 3,
-        "flag": "🔥",
-        "time_utc_str": "14:00",
-        "hhmm_utc": 1400
-      }
-    ]
+    "count": 0,
+    "list": []
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 337.5
+    "diff": 333.5
   },
   "cot": {
     "ok": false,
@@ -50,20 +42,20 @@
   },
   "options": {
     "ok": true,
-    "expiration": "2026-12-18",
+    "expiration": "2026-12-24",
     "qqq_strikes": {
-      "cw1": 700.0,
-      "cw2": 680.0,
-      "pw1": 580.0,
-      "pw2": 635.0,
-      "max_pain": 930.0
+      "cw1": 670.0,
+      "cw2": 710.0,
+      "pw1": 640.0,
+      "pw2": 610.0,
+      "max_pain": 656.0
     },
     "nas100_strikes": {
-      "cw1": 28805,
-      "cw2": 27982,
-      "pw1": 23867,
-      "pw2": 26130,
-      "max_pain": 38270
+      "cw1": 27566,
+      "cw2": 29212,
+      "pw1": 26332,
+      "pw2": 25097,
+      "max_pain": 26990
     },
     "needs_manual_override": false
   },
