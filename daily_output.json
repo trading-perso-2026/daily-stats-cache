@@ -1,37 +1,52 @@
 {
-  "generated_at": "2026-12-14T21:54:57.817068Z",
+  "generated_at": "2026-12-15T03:19:08.462961Z",
   "prediction_date": "2026-12-14",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": 0,
-    "py_bias_strength": 0,
-    "py_confidence": 19,
+    "py_bias": -1,
+    "py_bias_strength": 27,
+    "py_confidence": 36,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 49.64,
-      "bear_prob": 50.36,
-      "bias_label": "NEUTRAL",
-      "type_proba_max": 39.14
+      "bull_prob": 36.49,
+      "bear_prob": 63.51,
+      "bias_label": "BEARISH",
+      "type_proba_max": 46.65
     }
   },
   "prices": {
-    "nas100": 26361.0,
+    "nas100": 26392.5,
     "qqq": 631.760009765625,
     "vix": 24.579999923706055,
-    "ratio": 41.7262878189767
+    "ratio": 41.7761485248034
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 2,
+    "list": [
+      {
+        "title": "Core PPI m/m",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      },
+      {
+        "title": "PPI m/m",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      }
+    ]
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 40.25
+    "diff": 70.0
   },
   "cot": {
     "ok": false,
@@ -51,11 +66,11 @@
       "max_pain": 930.0
     },
     "nas100_strikes": {
-      "cw1": 29208,
-      "cw2": 28374,
-      "pw1": 24201,
-      "pw2": 26496,
-      "max_pain": 38805
+      "cw1": 29243,
+      "cw2": 28408,
+      "pw1": 24230,
+      "pw2": 26528,
+      "max_pain": 38852
     },
     "needs_manual_override": false
   },
