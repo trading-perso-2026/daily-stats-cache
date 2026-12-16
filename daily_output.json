@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-15T13:47:18.944653Z",
+  "generated_at": "2026-12-16T00:52:44.757879Z",
   "prediction_date": "2026-12-15",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": -1,
-    "py_bias_strength": 22,
-    "py_confidence": 34,
+    "py_bias_strength": 24,
+    "py_confidence": 32,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 38.77,
-      "bear_prob": 61.23,
+      "bull_prob": 37.8,
+      "bear_prob": 62.2,
       "bias_label": "BEARISH",
-      "type_proba_max": 47.15
+      "type_proba_max": 41.29
     }
   },
   "prices": {
-    "nas100": 26466.5,
-    "qqq": 631.760009765625,
-    "vix": 24.579999923706055,
-    "ratio": 41.89328161150741
+    "nas100": 25976.0,
+    "qqq": 626.3400268554688,
+    "vix": 25.3799991607666,
+    "ratio": 41.47268079035622
   },
   "news": {
     "ok": true,
     "count": 2,
     "list": [
       {
-        "title": "Core PPI m/m",
+        "title": "Core Retail Sales m/m",
         "impact": 2,
         "flag": "🔴",
         "time_utc_str": "08:30",
         "hhmm_utc": 830
       },
       {
-        "title": "PPI m/m",
+        "title": "Retail Sales m/m",
         "impact": 2,
         "flag": "🔴",
         "time_utc_str": "08:30",
@@ -45,8 +45,8 @@
   },
   "overnight": {
     "ok": true,
-    "bias": "Up",
-    "diff": 479.25
+    "bias": "Flat",
+    "diff": -12.25
   },
   "cot": {
     "ok": false,
@@ -61,16 +61,16 @@
     "qqq_strikes": {
       "cw1": 700.0,
       "cw2": 680.0,
-      "pw1": 580.0,
-      "pw2": 635.0,
+      "pw1": 550.0,
+      "pw2": 610.0,
       "max_pain": 930.0
     },
     "nas100_strikes": {
-      "cw1": 29325,
-      "cw2": 28487,
-      "pw1": 24298,
-      "pw2": 26602,
-      "max_pain": 38961
+      "cw1": 29031,
+      "cw2": 28201,
+      "pw1": 22810,
+      "pw2": 25298,
+      "max_pain": 38570
     },
     "needs_manual_override": false
   },
