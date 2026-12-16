@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:12:57.657551Z",
+  "generated_at": "2026-12-16T22:15:50.624652Z",
   "prediction_date": "2026-12-16",
   "ml": {
     "py_day_quality": 0,
@@ -75,7 +75,7 @@
     "needs_manual_override": false
   },
   "judas": {
-    "generated_at": "2026-12-16T22:12:55.772973Z",
+    "generated_at": "2026-12-16T22:15:49.876912Z",
     "ok": true,
     "prix_open_ny": 26375.25,
     "prix_extreme": 26177.75,
