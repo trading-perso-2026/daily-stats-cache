@@ -1,43 +1,36 @@
 {
-  "generated_at": "2026-12-16T23:54:28.419094Z",
-  "prediction_date": "2026-12-16",
+  "generated_at": "2026-12-17T11:24:28.448945Z",
+  "prediction_date": "2026-12-17",
   "ml": {
-    "py_day_quality": 0,
+    "py_day_quality": 1,
     "py_day_type": 4,
-    "py_bias": 0,
-    "py_bias_strength": 1,
-    "py_confidence": 24,
+    "py_bias": 1,
+    "py_bias_strength": 40,
+    "py_confidence": 55,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 49.2,
-      "bear_prob": 50.8,
-      "bias_label": "NEUTRAL",
-      "type_proba_max": 48.62
+      "bull_prob": 70.13,
+      "bear_prob": 29.87,
+      "bias_label": "BULLISH",
+      "type_proba_max": 71.78
     }
   },
   "prices": {
-    "nas100": 26528.0,
-    "qqq": 639.1300048828125,
-    "vix": 23.610000610351562,
-    "ratio": 41.50642247638496
+    "nas100": 27013.0,
+    "qqq": 638.8499755859375,
+    "vix": 21.959999084472656,
+    "ratio": 42.28379280319192
   },
   "news": {
     "ok": true,
-    "count": 2,
+    "count": 1,
     "list": [
       {
-        "title": "Core Retail Sales m/m",
-        "impact": 2,
-        "flag": "🔴",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
-      },
-      {
-        "title": "Retail Sales m/m",
-        "impact": 2,
-        "flag": "🔴",
+        "title": "Philly Fed Manufacturing Index",
+        "impact": 1,
+        "flag": "🟠",
         "time_utc_str": "08:30",
         "hhmm_utc": 830
       }
@@ -46,7 +39,7 @@
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 779.5
+    "diff": 764.0
   },
   "cot": {
     "ok": false,
@@ -66,11 +59,11 @@
       "max_pain": 930.0
     },
     "nas100_strikes": {
-      "cw1": 29054,
-      "cw2": 28224,
-      "pw1": 22829,
-      "pw2": 25319,
-      "max_pain": 38601
+      "cw1": 29599,
+      "cw2": 28753,
+      "pw1": 23256,
+      "pw2": 25793,
+      "max_pain": 39324
     },
     "needs_manual_override": false
   },
