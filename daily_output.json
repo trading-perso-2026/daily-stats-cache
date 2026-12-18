@@ -1,45 +1,52 @@
 {
-  "generated_at": "2026-12-17T21:56:09.536935Z",
-  "prediction_date": "2026-12-17",
+  "generated_at": "2026-12-18T10:54:47.435874Z",
+  "prediction_date": "2026-12-18",
   "ml": {
     "py_day_quality": 1,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 55,
-    "py_confidence": 63,
+    "py_bias_strength": 45,
+    "py_confidence": 59,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 77.88,
-      "bear_prob": 22.12,
+      "bull_prob": 72.65,
+      "bear_prob": 27.35,
       "bias_label": "BULLISH",
-      "type_proba_max": 71.78
+      "type_proba_max": 74.42
     }
   },
   "prices": {
-    "nas100": 27346.75,
-    "qqq": 659.4199829101562,
-    "vix": 21.389999389648438,
-    "ratio": 41.470914908148764
+    "nas100": 27536.25,
+    "qqq": 667.5380249023438,
+    "vix": 20.829999923706055,
+    "ratio": 41.25045910909474
   },
   "news": {
     "ok": true,
-    "count": 1,
+    "count": 2,
     "list": [
       {
-        "title": "Philly Fed Manufacturing Index",
+        "title": "Revised UoM Consumer Sentiment",
         "impact": 1,
         "flag": "🟠",
-        "time_utc_str": "08:30",
-        "hhmm_utc": 830
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
+      },
+      {
+        "title": "Revised UoM Inflation Expectations",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
       }
     ]
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 1098.75
+    "diff": 150.5
   },
   "cot": {
     "ok": false,
@@ -59,11 +66,11 @@
       "max_pain": 930.0
     },
     "nas100_strikes": {
-      "cw1": 29030,
-      "cw2": 28200,
-      "pw1": 22809,
-      "pw2": 25297,
-      "max_pain": 38568
+      "cw1": 28875,
+      "cw2": 28050,
+      "pw1": 22688,
+      "pw2": 25163,
+      "max_pain": 38363
     },
     "needs_manual_override": false
   },
