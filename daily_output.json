@@ -1,52 +1,37 @@
 {
-  "generated_at": "2026-12-18T21:46:54.582436Z",
+  "generated_at": "2026-12-19T10:26:03.629179Z",
   "prediction_date": "2026-12-18",
   "ml": {
     "py_day_quality": 1,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 54,
-    "py_confidence": 67,
+    "py_bias_strength": 42,
+    "py_confidence": 60,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 77.06,
-      "bear_prob": 22.94,
+      "bull_prob": 71.34,
+      "bear_prob": 28.66,
       "bias_label": "BULLISH",
-      "type_proba_max": 80.12
+      "type_proba_max": 79.63
     }
   },
   "prices": {
-    "nas100": 27627.5,
-    "qqq": 666.75,
-    "vix": 19.530000686645508,
-    "ratio": 41.4360704911886
+    "nas100": 28118.25,
+    "qqq": 677.7999877929688,
+    "vix": 17.389999389648438,
+    "ratio": 41.48458321983418
   },
   "news": {
     "ok": true,
-    "count": 2,
-    "list": [
-      {
-        "title": "Revised UoM Consumer Sentiment",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
-      },
-      {
-        "title": "Revised UoM Inflation Expectations",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
-      }
-    ]
+    "count": 0,
+    "list": []
   },
   "overnight": {
     "ok": true,
     "bias": "Up",
-    "diff": 241.75
+    "diff": 732.5
   },
   "cot": {
     "ok": false,
@@ -57,20 +42,20 @@
   },
   "options": {
     "ok": true,
-    "expiration": "2026-12-24",
+    "expiration": "2026-12-31",
     "qqq_strikes": {
-      "cw1": 670.0,
-      "cw2": 685.0,
-      "pw1": 655.0,
-      "pw2": 640.0,
-      "max_pain": 650.0
+      "cw1": 715.0,
+      "cw2": 680.0,
+      "pw1": 625.0,
+      "pw2": 620.0,
+      "max_pain": 667.0
     },
     "nas100_strikes": {
-      "cw1": 27762,
-      "cw2": 28384,
-      "pw1": 27141,
-      "pw2": 26519,
-      "max_pain": 26933
+      "cw1": 29661,
+      "cw2": 28210,
+      "pw1": 25928,
+      "pw2": 25720,
+      "max_pain": 27670
     },
     "needs_manual_override": false
   },
