@@ -1,37 +1,45 @@
 {
-  "generated_at": "2026-12-22T00:17:23.044591Z",
-  "prediction_date": "2026-12-21",
+  "generated_at": "2026-12-22T12:21:39.126132Z",
+  "prediction_date": "2026-12-22",
   "ml": {
-    "py_day_quality": 1,
+    "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 43,
-    "py_confidence": 59,
+    "py_bias_strength": 15,
+    "py_confidence": 40,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 71.96,
-      "bear_prob": 28.04,
+      "bull_prob": 57.56,
+      "bear_prob": 42.44,
       "bias_label": "BULLISH",
-      "type_proba_max": 76.55
+      "type_proba_max": 66.38
     }
   },
   "prices": {
-    "nas100": 28113.75,
-    "qqq": 675.8150024414062,
-    "vix": 17.3700008392334,
-    "ratio": 41.59977197670673
+    "nas100": 27828.75,
+    "qqq": 678.0,
+    "vix": 17.709999084472656,
+    "ratio": 41.04535398230089
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 1,
+    "list": [
+      {
+        "title": "CB Consumer Confidence",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "10:00",
+        "hhmm_utc": 1000
+      }
+    ]
   },
   "overnight": {
     "ok": true,
-    "bias": "Up",
-    "diff": 743.0703125
+    "bias": "Down",
+    "diff": -348.75
   },
   "cot": {
     "ok": false,
@@ -44,18 +52,18 @@
     "ok": true,
     "expiration": "2026-12-24",
     "qqq_strikes": {
-      "cw1": 685.0,
-      "cw2": 670.0,
+      "cw1": 700.0,
+      "cw2": 685.0,
       "pw1": 640.0,
       "pw2": 550.0,
-      "max_pain": 661.0
+      "max_pain": 665.0
     },
     "nas100_strikes": {
-      "cw1": 28496,
-      "cw2": 27872,
-      "pw1": 26624,
-      "pw2": 22880,
-      "max_pain": 27497
+      "cw1": 28732,
+      "cw2": 28116,
+      "pw1": 26269,
+      "pw2": 22575,
+      "max_pain": 27295
     },
     "needs_manual_override": false
   },
