@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:26:54.564263Z",
+  "generated_at": "2026-12-22T22:53:12.386521Z",
   "prediction_date": "2026-12-22",
   "ml": {
     "py_day_quality": 0,
@@ -91,7 +91,7 @@
     "tv_update1_scenario_holds": true
   },
   "postlunch": {
-    "generated_at": "2026-12-22T22:26:53.670698Z",
+    "generated_at": "2026-12-22T22:53:11.705992Z",
     "ok": true,
     "prix_open_ny": 27858.5,
     "prix_lunch": 27686.75,
