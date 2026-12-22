@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:29:13.412762Z",
+  "generated_at": "2026-12-22T22:15:41.493274Z",
   "prediction_date": "2026-12-22",
   "ml": {
     "py_day_quality": 0,
@@ -91,8 +91,22 @@
     "tv_update1_scenario_holds": true
   },
   "postlunch": {
-    "generated_at": "2026-12-22T00:17:22.552997Z",
-    "ok": false,
-    "error": "Pas de données après NY open"
+    "generated_at": "2026-12-22T22:15:40.648237Z",
+    "ok": true,
+    "prix_open_ny": 27858.5,
+    "prix_lunch": 27686.75,
+    "prix_current": 27882.25,
+    "mouvement_am": -171.8,
+    "mouvement_pm": 195.5,
+    "amplitude_pm": 195.5,
+    "sens_am": -1,
+    "sens_pm": 1,
+    "type_pm": "reversal",
+    "explication": "PM dans le sens OPPOSÉ à AM, amplitude 196 > 50 → REVERSAL",
+    "target_pm": 27942,
+    "doit_activer": true,
+    "tv_update2_active": true,
+    "tv_update2_type": "reversal",
+    "tv_update2_target_pm": 27942
   }
 }
