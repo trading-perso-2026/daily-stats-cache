@@ -1,45 +1,59 @@
 {
-  "generated_at": "2026-12-22T22:53:12.386521Z",
-  "prediction_date": "2026-12-22",
+  "generated_at": "2026-12-23T11:57:28.618820Z",
+  "prediction_date": "2026-12-23",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": 0,
-    "py_bias_strength": 4,
-    "py_confidence": 34,
+    "py_bias": 1,
+    "py_bias_strength": 17,
+    "py_confidence": 41,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 47.9,
-      "bear_prob": 52.1,
-      "bias_label": "NEUTRAL",
-      "type_proba_max": 65.46
+      "bull_prob": 58.67,
+      "bear_prob": 41.33,
+      "bias_label": "BULLISH",
+      "type_proba_max": 65.74
     }
   },
   "prices": {
-    "nas100": 27737.25,
-    "qqq": 667.0999755859375,
-    "vix": 17.469999313354492,
-    "ratio": 41.578850269987484
+    "nas100": 27832.0,
+    "qqq": 669.1749877929688,
+    "vix": 17.25,
+    "ratio": 41.59151269504822
   },
   "news": {
     "ok": true,
-    "count": 1,
+    "count": 3,
     "list": [
       {
-        "title": "CB Consumer Confidence",
+        "title": "Core PCE Price Index m/m",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      },
+      {
+        "title": "Final GDP q/q",
+        "impact": 2,
+        "flag": "🔴",
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
+      },
+      {
+        "title": "Final GDP Price Index q/q",
         "impact": 1,
         "flag": "🟠",
-        "time_utc_str": "10:00",
-        "hhmm_utc": 1000
+        "time_utc_str": "08:30",
+        "hhmm_utc": 830
       }
     ]
   },
   "overnight": {
     "ok": true,
-    "bias": "Down",
-    "diff": -440.25
+    "bias": "Flat",
+    "diff": 17.5
   },
   "cot": {
     "ok": false,
@@ -52,18 +66,18 @@
     "ok": true,
     "expiration": "2026-12-24",
     "qqq_strikes": {
-      "cw1": 700.0,
-      "cw2": 685.0,
+      "cw1": 685.0,
+      "cw2": 700.0,
       "pw1": 640.0,
-      "pw2": 550.0,
+      "pw2": 660.0,
       "max_pain": 665.0
     },
     "nas100_strikes": {
-      "cw1": 29105,
-      "cw2": 28482,
-      "pw1": 26610,
-      "pw2": 22868,
-      "max_pain": 27650
+      "cw1": 28490,
+      "cw2": 29114,
+      "pw1": 26619,
+      "pw2": 27450,
+      "max_pain": 27658
     },
     "needs_manual_override": false
   },
