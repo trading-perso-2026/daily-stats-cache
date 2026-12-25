@@ -1,23 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:06:29.512139Z",
-  "ok": true,
-  "prix_open_ny": 28208.5,
-  "prix_extreme": 28360.5,
-  "prix_actuel": 28277.0,
-  "mouvement_initial": 152.0,
-  "amplitude": 152.0,
-  "direction": 1,
-  "recuperation": 83.5,
-  "recuperation_pct": 54.9,
-  "judas_confirme": true,
-  "biais_ml_predit": 1,
-  "atr_daily": 734.6,
-  "seuil_invalidation": 367.3,
-  "mouvement_total": 68.5,
-  "scenario_holds": true,
-  "tv_update1_active": true,
-  "tv_update1_judas_confirmed": true,
-  "tv_update1_judas_dir": 1,
-  "tv_update1_judas_amp": 152,
-  "tv_update1_scenario_holds": true
+  "generated_at": "2026-12-25T19:37:59.293342Z",
+  "ok": false,
+  "error": "Session NY pas encore ouverte ou pas assez de données"
 }
