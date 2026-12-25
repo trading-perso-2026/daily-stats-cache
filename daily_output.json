@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:35:14.505751Z",
+  "generated_at": "2026-12-25T15:56:09.309023Z",
   "prediction_date": "2026-12-24",
   "ml": {
     "py_day_quality": 1,
@@ -42,20 +42,20 @@
   },
   "options": {
     "ok": true,
-    "expiration": "2026-12-28",
+    "expiration": "2026-12-31",
     "qqq_strikes": {
-      "cw1": 645.0,
-      "cw2": 650.0,
-      "pw1": 550.0,
-      "pw2": 525.0,
-      "max_pain": 658.0
+      "cw1": 715.0,
+      "cw2": 700.0,
+      "pw1": 630.0,
+      "pw2": 625.0,
+      "max_pain": 665.0
     },
     "nas100_strikes": {
-      "cw1": 26791,
-      "cw2": 26999,
-      "pw1": 22845,
-      "pw2": 21807,
-      "max_pain": 27331
+      "cw1": 29699,
+      "cw2": 29076,
+      "pw1": 26168,
+      "pw2": 25960,
+      "max_pain": 27622
     },
     "needs_manual_override": false
   },
