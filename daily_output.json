@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-27T11:32:45.843147Z",
+  "generated_at": "2026-12-27T14:17:06.501924Z",
   "prediction_date": "2026-12-24",
   "ml": {
     "py_day_quality": 1,
     "py_day_type": 4,
-    "py_bias": 1,
-    "py_bias_strength": 39,
-    "py_confidence": 57,
+    "py_bias": -1,
+    "py_bias_strength": 27,
+    "py_confidence": 50,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 69.91,
-      "bear_prob": 30.09,
-      "bias_label": "BULLISH",
-      "type_proba_max": 76.22
+      "bull_prob": 36.39,
+      "bear_prob": 63.61,
+      "bias_label": "BEARISH",
+      "type_proba_max": 74.86
     }
   },
   "prices": {
