@@ -1,37 +1,45 @@
 {
-  "generated_at": "2026-12-27T15:35:09.212355Z",
-  "prediction_date": "2026-12-24",
+  "generated_at": "2026-12-28T13:50:54.799532Z",
+  "prediction_date": "2026-12-28",
   "ml": {
-    "py_day_quality": 1,
+    "py_day_quality": 0,
     "py_day_type": 4,
-    "py_bias": -1,
-    "py_bias_strength": 27,
-    "py_confidence": 50,
+    "py_bias": 1,
+    "py_bias_strength": 29,
+    "py_confidence": 44,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 36.39,
-      "bear_prob": 63.61,
-      "bias_label": "BEARISH",
-      "type_proba_max": 74.86
+      "bull_prob": 64.51,
+      "bear_prob": 35.49,
+      "bias_label": "BULLISH",
+      "type_proba_max": 60.37
     }
   },
   "prices": {
-    "nas100": 28246.5,
+    "nas100": 28061.5,
     "qqq": 680.77001953125,
-    "vix": 14.819999694824219,
-    "ratio": 41.49198582430138
+    "vix": 17.010000228881836,
+    "ratio": 41.220234726731924
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 1,
+    "list": [
+      {
+        "title": "President Trump Speaks",
+        "impact": 1,
+        "flag": "🟠",
+        "time_utc_str": "09:30",
+        "hhmm_utc": 930
+      }
+    ]
   },
   "overnight": {
     "ok": true,
-    "bias": "Up",
-    "diff": 134.5
+    "bias": "Down",
+    "diff": -211.0
   },
   "cot": {
     "ok": false,
@@ -42,20 +50,20 @@
   },
   "options": {
     "ok": true,
-    "expiration": "2027-01-08",
+    "expiration": "2026-12-31",
     "qqq_strikes": {
-      "cw1": 650.0,
-      "cw2": 697.0,
-      "pw1": 625.0,
-      "pw2": 660.0,
-      "max_pain": 660.0
+      "cw1": 715.0,
+      "cw2": 700.0,
+      "pw1": 630.0,
+      "pw2": 625.0,
+      "max_pain": 666.0
     },
     "nas100_strikes": {
-      "cw1": 26970,
-      "cw2": 28920,
-      "pw1": 25932,
-      "pw2": 27385,
-      "max_pain": 27385
+      "cw1": 29472,
+      "cw2": 28854,
+      "pw1": 25969,
+      "pw2": 25763,
+      "max_pain": 27453
     },
     "needs_manual_override": false
   },
