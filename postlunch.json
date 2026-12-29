@@ -1,5 +1,19 @@
 {
-  "generated_at": "2026-12-29T01:39:39.604408Z",
-  "ok": false,
-  "error": "Pas de données après NY open"
+  "generated_at": "2026-12-29T22:45:45.951550Z",
+  "ok": true,
+  "prix_open_ny": 28092.0,
+  "prix_lunch": 28128.5,
+  "prix_current": 28009.5,
+  "mouvement_am": 36.5,
+  "mouvement_pm": -119.0,
+  "amplitude_pm": 119.0,
+  "sens_am": 1,
+  "sens_pm": -1,
+  "type_pm": "reversal",
+  "explication": "PM dans le sens OPPOSÉ à AM, amplitude 119 > 50 → REVERSAL",
+  "target_pm": 27950,
+  "doit_activer": true,
+  "tv_update2_active": true,
+  "tv_update2_type": "reversal",
+  "tv_update2_target_pm": 27950
 }
