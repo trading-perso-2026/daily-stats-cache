@@ -1,45 +1,37 @@
 {
-  "generated_at": "2026-12-29T01:39:40.175394Z",
-  "prediction_date": "2026-12-28",
+  "generated_at": "2026-12-29T13:15:13.686735Z",
+  "prediction_date": "2026-12-29",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 0,
-    "py_bias_strength": 2,
-    "py_confidence": 34,
+    "py_bias_strength": 9,
+    "py_confidence": 36,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 51.32,
-      "bear_prob": 48.68,
+      "bull_prob": 54.83,
+      "bear_prob": 45.17,
       "bias_label": "NEUTRAL",
-      "type_proba_max": 66.84
+      "type_proba_max": 63.97
     }
   },
   "prices": {
-    "nas100": 28114.75,
-    "qqq": 677.8400268554688,
-    "vix": 15.789999961853027,
-    "ratio": 41.47696932331604
+    "nas100": 28139.25,
+    "qqq": 678.7000122070312,
+    "vix": 15.84000015258789,
+    "ratio": 41.46051199924891
   },
   "news": {
     "ok": true,
-    "count": 1,
-    "list": [
-      {
-        "title": "President Trump Speaks",
-        "impact": 1,
-        "flag": "🟠",
-        "time_utc_str": "09:30",
-        "hhmm_utc": 930
-      }
-    ]
+    "count": 0,
+    "list": []
   },
   "overnight": {
     "ok": true,
     "bias": "Down",
-    "diff": -157.75
+    "diff": -45.5
   },
   "cot": {
     "ok": false,
@@ -56,14 +48,14 @@
       "cw2": 700.0,
       "pw1": 630.0,
       "pw2": 625.0,
-      "max_pain": 666.0
+      "max_pain": 667.0
     },
     "nas100_strikes": {
-      "cw1": 29656,
-      "cw2": 29034,
-      "pw1": 26130,
-      "pw2": 25923,
-      "max_pain": 27624
+      "cw1": 29644,
+      "cw2": 29022,
+      "pw1": 26120,
+      "pw2": 25913,
+      "max_pain": 27654
     },
     "needs_manual_override": false
   },
