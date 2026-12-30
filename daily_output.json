@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:26:54.638841Z",
+  "generated_at": "2026-12-30T20:35:57.908307Z",
   "prediction_date": "2026-12-30",
   "ml": {
     "py_day_quality": 0,
@@ -62,27 +62,9 @@
     "needs_manual_override": false
   },
   "judas": {
-    "generated_at": "2026-12-29T21:25:44.838819Z",
-    "ok": true,
-    "prix_open_ny": 28092.0,
-    "prix_extreme": 28212.0,
-    "prix_actuel": 27998.25,
-    "mouvement_initial": 120.0,
-    "amplitude": 120.0,
-    "direction": 1,
-    "recuperation": 213.8,
-    "recuperation_pct": 178.1,
-    "judas_confirme": true,
-    "biais_ml_predit": 0,
-    "atr_daily": 703.5,
-    "seuil_invalidation": 351.7,
-    "mouvement_total": -93.8,
-    "scenario_holds": true,
-    "tv_update1_active": true,
-    "tv_update1_judas_confirmed": true,
-    "tv_update1_judas_dir": 1,
-    "tv_update1_judas_amp": 120,
-    "tv_update1_scenario_holds": true
+    "generated_at": "2026-12-30T20:35:56.532932Z",
+    "ok": false,
+    "error": "Pas assez de données 5min"
   },
   "postlunch": {
     "generated_at": "2026-12-29T23:19:40.984020Z",
