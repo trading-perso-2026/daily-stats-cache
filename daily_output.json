@@ -1,37 +1,45 @@
 {
-  "generated_at": "2026-12-29T23:19:41.566313Z",
-  "prediction_date": "2026-12-29",
+  "generated_at": "2026-12-30T12:29:25.494659Z",
+  "prediction_date": "2026-12-30",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 0,
     "py_bias_strength": 3,
-    "py_confidence": 33,
+    "py_confidence": 34,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 51.59,
-      "bear_prob": 48.41,
+      "bull_prob": 48.17,
+      "bear_prob": 51.83,
       "bias_label": "NEUTRAL",
-      "type_proba_max": 63.43
+      "type_proba_max": 65.39
     }
   },
   "prices": {
-    "nas100": 28115.0,
-    "qqq": 677.8049926757812,
-    "vix": 15.619999885559082,
-    "ratio": 41.47948201002471
+    "nas100": 28158.25,
+    "qqq": 674.6614990234375,
+    "vix": 15.579999923706055,
+    "ratio": 41.73685624681214
   },
   "news": {
     "ok": true,
-    "count": 0,
-    "list": []
+    "count": 1,
+    "list": [
+      {
+        "title": "FOMC Meeting Minutes",
+        "impact": 3,
+        "flag": "🔥",
+        "time_utc_str": "14:00",
+        "hhmm_utc": 1400
+      }
+    ]
   },
   "overnight": {
     "ok": true,
-    "bias": "Down",
-    "diff": -69.75
+    "bias": "Up",
+    "diff": 136.5
   },
   "cot": {
     "ok": false,
@@ -51,11 +59,11 @@
       "max_pain": 667.0
     },
     "nas100_strikes": {
-      "cw1": 29658,
-      "cw2": 29036,
-      "pw1": 26132,
-      "pw2": 25925,
-      "max_pain": 27667
+      "cw1": 29842,
+      "cw2": 29216,
+      "pw1": 26294,
+      "pw2": 26086,
+      "max_pain": 27838
     },
     "needs_manual_override": false
   },
