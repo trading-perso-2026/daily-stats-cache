@@ -1,40 +1,32 @@
 {
-  "generated_at": "2026-12-30T23:27:11.332825Z",
-  "prediction_date": "2026-12-30",
+  "generated_at": "2026-12-31T12:50:27.362456Z",
+  "prediction_date": "2026-12-31",
   "ml": {
     "py_day_quality": 0,
     "py_day_type": 4,
     "py_bias": 1,
-    "py_bias_strength": 18,
-    "py_confidence": 36,
+    "py_bias_strength": 24,
+    "py_confidence": 34,
     "py_first_move": 0,
     "py_first_amp_min": 30,
     "py_first_amp_max": 60,
     "meta": {
-      "bull_prob": 59.24,
-      "bear_prob": 40.76,
+      "bull_prob": 62.12,
+      "bear_prob": 37.88,
       "bias_label": "BULLISH",
-      "type_proba_max": 55.2
+      "type_proba_max": 44.93
     }
   },
   "prices": {
     "nas100": null,
-    "qqq": 671.1699829101562,
-    "vix": 16.209999084472656,
+    "qqq": 669.5499877929688,
+    "vix": 17.860000610351562,
     "ratio": null
   },
   "news": {
     "ok": true,
-    "count": 1,
-    "list": [
-      {
-        "title": "FOMC Meeting Minutes",
-        "impact": 3,
-        "flag": "🔥",
-        "time_utc_str": "14:00",
-        "hhmm_utc": 1400
-      }
-    ]
+    "count": 0,
+    "list": []
   },
   "overnight": {
     "ok": false,
@@ -50,13 +42,13 @@
   },
   "options": {
     "ok": true,
-    "expiration": "2026-12-31",
+    "expiration": "2027-01-04",
     "qqq_strikes": {
-      "cw1": 715.0,
-      "cw2": 700.0,
-      "pw1": 630.0,
-      "pw2": 625.0,
-      "max_pain": 667.0
+      "cw1": 705.0,
+      "cw2": 688.0,
+      "pw1": 500.0,
+      "pw2": 660.0,
+      "max_pain": 670.0
     },
     "nas100_strikes": {},
     "needs_manual_override": false
