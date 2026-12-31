@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:50:59.353935Z",
+  "generated_at": "2026-12-31T23:20:13.221615Z",
   "prediction_date": "2026-12-31",
   "ml": {
     "py_day_quality": 0,
@@ -59,7 +59,7 @@
     "error": "Pas assez de données 5min"
   },
   "postlunch": {
-    "generated_at": "2026-12-31T22:50:59.002971Z",
+    "generated_at": "2026-12-31T23:20:11.522216Z",
     "ok": false,
     "error": "Pas assez de données 15min"
   }
