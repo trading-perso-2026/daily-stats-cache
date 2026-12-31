@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:40:37.661298Z",
+  "generated_at": "2026-12-31T20:48:31.794751Z",
   "prediction_date": "2026-12-31",
   "ml": {
     "py_day_quality": 0,
@@ -54,7 +54,7 @@
     "needs_manual_override": false
   },
   "judas": {
-    "generated_at": "2026-12-30T20:50:33.523616Z",
+    "generated_at": "2026-12-31T20:48:31.454940Z",
     "ok": false,
     "error": "Pas assez de données 5min"
   },
